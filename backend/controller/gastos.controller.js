@@ -7,6 +7,14 @@ class GastosController{
         response.json({
             datos
         })
+    }
 
+     static async obtenerCategorias(request, response){
+        const datos = await modelo.obtenerCategorias()
+        response.json({
+            datos
+        })
     }
 }
+
+module.exports = GastosController
